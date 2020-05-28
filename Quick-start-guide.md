@@ -11,23 +11,15 @@ To launch Nibras, simply download and extract the file Nibras-bundle-<platform>.
 
 `************************************************************`
 
-`*                                                          *`
-
 `* Nibras has launched.                                     *`
 
 `* In the standard configuration, you can access it from:   *`
 
-`*                                                          *`
-
 `* https://localhost:1441/nibras                            *`
-
-`*                                                          *`
 
 `* To stop Nibras, press ctrl+c in this window, or          *`
 
 `* run ./scripts/stop script.                               *`
-
-`*                                                          *`
 
 `************************************************************`
 
