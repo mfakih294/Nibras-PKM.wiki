@@ -10,15 +10,25 @@
 To launch Nibras, simply download and extract the file Nibras-bundle-<platform>.zip from the releases section on Nibras PKM GitHub page to your hard disk e.g. on **C:/**. Then run the start script in the ./scripts folder. A terminal window will open and display the log of the launching process. When Nibras is full launched a text message like the one below will appear.
 
 `************************************************************`
+
 `*                                                          *`
+
 `* Nibras has launched.                                     *`
+
 `* In the standard configuration, you can access it from:   *`
+
 `*                                                          *`
+
 `* https://localhost:1441/nibras                            *`
+
 `*                                                          *`
+
 `* To stop Nibras, press ctrl+c in this window, or          *`
+
 `* run ./scripts/stop script.                               *`
+
 `*                                                          *`
+
 `************************************************************`
 
 
